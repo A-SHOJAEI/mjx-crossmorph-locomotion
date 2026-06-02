@@ -1,0 +1,761 @@
+{
+  "morphs": [
+    "go2",
+    "anymal_c",
+    "a1",
+    "go1"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_adapt": 30,
+  "rows": [
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "anymal_c",
+      "seed": 0,
+      "reached_transfer": 0.859375,
+      "reached_scratch": 0.90234375,
+      "transfer_gain": -0.04296875,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "a1",
+      "seed": 0,
+      "reached_transfer": 0.2109375,
+      "reached_scratch": 0.28125,
+      "transfer_gain": -0.0703125,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "go1",
+      "seed": 0,
+      "reached_transfer": 0.421875,
+      "reached_scratch": 0.44921875,
+      "transfer_gain": -0.02734375,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "go2",
+      "seed": 0,
+      "reached_transfer": 0.24609375,
+      "reached_scratch": 0.21875,
+      "transfer_gain": 0.02734375,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "a1",
+      "seed": 0,
+      "reached_transfer": 0.3125,
+      "reached_scratch": 0.28125,
+      "transfer_gain": 0.03125,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "go1",
+      "seed": 0,
+      "reached_transfer": 0.5078125,
+      "reached_scratch": 0.44921875,
+      "transfer_gain": 0.05859375,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "go2",
+      "seed": 0,
+      "reached_transfer": 0.2734375,
+      "reached_scratch": 0.21875,
+      "transfer_gain": 0.0546875,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "anymal_c",
+      "seed": 0,
+      "reached_transfer": 0.8828125,
+      "reached_scratch": 0.90234375,
+      "transfer_gain": -0.01953125,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "go1",
+      "seed": 0,
+      "reached_transfer": 0.42578125,
+      "reached_scratch": 0.44921875,
+      "transfer_gain": -0.0234375,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "go2",
+      "seed": 0,
+      "reached_transfer": 0.32421875,
+      "reached_scratch": 0.21875,
+      "transfer_gain": 0.10546875,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "anymal_c",
+      "seed": 0,
+      "reached_transfer": 0.921875,
+      "reached_scratch": 0.90234375,
+      "transfer_gain": 0.01953125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "a1",
+      "seed": 0,
+      "reached_transfer": 0.2109375,
+      "reached_scratch": 0.28125,
+      "transfer_gain": -0.0703125,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "anymal_c",
+      "seed": 1,
+      "reached_transfer": 0.9140625,
+      "reached_scratch": 0.81640625,
+      "transfer_gain": 0.09765625,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "a1",
+      "seed": 1,
+      "reached_transfer": 0.19140625,
+      "reached_scratch": 0.21875,
+      "transfer_gain": -0.02734375,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "go1",
+      "seed": 1,
+      "reached_transfer": 0.42578125,
+      "reached_scratch": 0.41015625,
+      "transfer_gain": 0.015625,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "go2",
+      "seed": 1,
+      "reached_transfer": 0.15234375,
+      "reached_scratch": 0.1484375,
+      "transfer_gain": 0.00390625,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "a1",
+      "seed": 1,
+      "reached_transfer": 0.2421875,
+      "reached_scratch": 0.21875,
+      "transfer_gain": 0.0234375,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "go1",
+      "seed": 1,
+      "reached_transfer": 0.44140625,
+      "reached_scratch": 0.41015625,
+      "transfer_gain": 0.03125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "go2",
+      "seed": 1,
+      "reached_transfer": 0.13671875,
+      "reached_scratch": 0.1484375,
+      "transfer_gain": -0.01171875,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "anymal_c",
+      "seed": 1,
+      "reached_transfer": 0.83984375,
+      "reached_scratch": 0.81640625,
+      "transfer_gain": 0.0234375,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "go1",
+      "seed": 1,
+      "reached_transfer": 0.421875,
+      "reached_scratch": 0.41015625,
+      "transfer_gain": 0.01171875,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "go2",
+      "seed": 1,
+      "reached_transfer": 0.16015625,
+      "reached_scratch": 0.1484375,
+      "transfer_gain": 0.01171875,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "anymal_c",
+      "seed": 1,
+      "reached_transfer": 0.8359375,
+      "reached_scratch": 0.81640625,
+      "transfer_gain": 0.01953125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "a1",
+      "seed": 1,
+      "reached_transfer": 0.234375,
+      "reached_scratch": 0.21875,
+      "transfer_gain": 0.015625,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "anymal_c",
+      "seed": 2,
+      "reached_transfer": 0.80859375,
+      "reached_scratch": 0.765625,
+      "transfer_gain": 0.04296875,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "a1",
+      "seed": 2,
+      "reached_transfer": 0.23828125,
+      "reached_scratch": 0.28125,
+      "transfer_gain": -0.04296875,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "base",
+      "source": "go2",
+      "target": "go1",
+      "seed": 2,
+      "reached_transfer": 0.36328125,
+      "reached_scratch": 0.4296875,
+      "transfer_gain": -0.06640625,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "go2",
+      "seed": 2,
+      "reached_transfer": 0.1640625,
+      "reached_scratch": 0.203125,
+      "transfer_gain": -0.0390625,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "a1",
+      "seed": 2,
+      "reached_transfer": 0.29296875,
+      "reached_scratch": 0.28125,
+      "transfer_gain": 0.01171875,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "base",
+      "source": "anymal_c",
+      "target": "go1",
+      "seed": 2,
+      "reached_transfer": 0.4609375,
+      "reached_scratch": 0.4296875,
+      "transfer_gain": 0.03125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "go2",
+      "seed": 2,
+      "reached_transfer": 0.21484375,
+      "reached_scratch": 0.203125,
+      "transfer_gain": 0.01171875,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "anymal_c",
+      "seed": 2,
+      "reached_transfer": 0.7890625,
+      "reached_scratch": 0.765625,
+      "transfer_gain": 0.0234375,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "base",
+      "source": "a1",
+      "target": "go1",
+      "seed": 2,
+      "reached_transfer": 0.453125,
+      "reached_scratch": 0.4296875,
+      "transfer_gain": 0.0234375,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "go2",
+      "seed": 2,
+      "reached_transfer": 0.19921875,
+      "reached_scratch": 0.203125,
+      "transfer_gain": -0.00390625,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "anymal_c",
+      "seed": 2,
+      "reached_transfer": 0.78125,
+      "reached_scratch": 0.765625,
+      "transfer_gain": 0.015625,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "base",
+      "source": "go1",
+      "target": "a1",
+      "seed": 2,
+      "reached_transfer": 0.26171875,
+      "reached_scratch": 0.28125,
+      "transfer_gain": -0.01953125,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "anymal_c",
+      "seed": 0,
+      "reached_transfer": 0.87109375,
+      "reached_scratch": 0.8984375,
+      "transfer_gain": -0.02734375,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "a1",
+      "seed": 0,
+      "reached_transfer": 0.2578125,
+      "reached_scratch": 0.28515625,
+      "transfer_gain": -0.02734375,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "go1",
+      "seed": 0,
+      "reached_transfer": 0.4609375,
+      "reached_scratch": 0.515625,
+      "transfer_gain": -0.0546875,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "go2",
+      "seed": 0,
+      "reached_transfer": 0.2578125,
+      "reached_scratch": 0.26953125,
+      "transfer_gain": -0.01171875,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "a1",
+      "seed": 0,
+      "reached_transfer": 0.2734375,
+      "reached_scratch": 0.28515625,
+      "transfer_gain": -0.01171875,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "go1",
+      "seed": 0,
+      "reached_transfer": 0.390625,
+      "reached_scratch": 0.515625,
+      "transfer_gain": -0.125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "go2",
+      "seed": 0,
+      "reached_transfer": 0.25390625,
+      "reached_scratch": 0.26953125,
+      "transfer_gain": -0.015625,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "anymal_c",
+      "seed": 0,
+      "reached_transfer": 0.84375,
+      "reached_scratch": 0.8984375,
+      "transfer_gain": -0.0546875,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "go1",
+      "seed": 0,
+      "reached_transfer": 0.37890625,
+      "reached_scratch": 0.515625,
+      "transfer_gain": -0.13671875,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "go2",
+      "seed": 0,
+      "reached_transfer": 0.2578125,
+      "reached_scratch": 0.26953125,
+      "transfer_gain": -0.01171875,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "anymal_c",
+      "seed": 0,
+      "reached_transfer": 0.84765625,
+      "reached_scratch": 0.8984375,
+      "transfer_gain": -0.05078125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "a1",
+      "seed": 0,
+      "reached_transfer": 0.22265625,
+      "reached_scratch": 0.28515625,
+      "transfer_gain": -0.0625,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "anymal_c",
+      "seed": 1,
+      "reached_transfer": 0.87890625,
+      "reached_scratch": 0.82421875,
+      "transfer_gain": 0.0546875,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "a1",
+      "seed": 1,
+      "reached_transfer": 0.19140625,
+      "reached_scratch": 0.22265625,
+      "transfer_gain": -0.03125,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "go1",
+      "seed": 1,
+      "reached_transfer": 0.45703125,
+      "reached_scratch": 0.39453125,
+      "transfer_gain": 0.0625,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "go2",
+      "seed": 1,
+      "reached_transfer": 0.15625,
+      "reached_scratch": 0.13671875,
+      "transfer_gain": 0.01953125,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "a1",
+      "seed": 1,
+      "reached_transfer": 0.21875,
+      "reached_scratch": 0.22265625,
+      "transfer_gain": -0.00390625,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "go1",
+      "seed": 1,
+      "reached_transfer": 0.41015625,
+      "reached_scratch": 0.39453125,
+      "transfer_gain": 0.015625,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "go2",
+      "seed": 1,
+      "reached_transfer": 0.14453125,
+      "reached_scratch": 0.13671875,
+      "transfer_gain": 0.0078125,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "anymal_c",
+      "seed": 1,
+      "reached_transfer": 0.78515625,
+      "reached_scratch": 0.82421875,
+      "transfer_gain": -0.0390625,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "go1",
+      "seed": 1,
+      "reached_transfer": 0.41015625,
+      "reached_scratch": 0.39453125,
+      "transfer_gain": 0.015625,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "go2",
+      "seed": 1,
+      "reached_transfer": 0.15234375,
+      "reached_scratch": 0.13671875,
+      "transfer_gain": 0.015625,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "anymal_c",
+      "seed": 1,
+      "reached_transfer": 0.83203125,
+      "reached_scratch": 0.82421875,
+      "transfer_gain": 0.0078125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "a1",
+      "seed": 1,
+      "reached_transfer": 0.234375,
+      "reached_scratch": 0.22265625,
+      "transfer_gain": 0.01171875,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "anymal_c",
+      "seed": 2,
+      "reached_transfer": 0.875,
+      "reached_scratch": 0.8671875,
+      "transfer_gain": 0.0078125,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "a1",
+      "seed": 2,
+      "reached_transfer": 0.25,
+      "reached_scratch": 0.27734375,
+      "transfer_gain": -0.02734375,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "cond",
+      "source": "go2",
+      "target": "go1",
+      "seed": 2,
+      "reached_transfer": 0.40234375,
+      "reached_scratch": 0.40625,
+      "transfer_gain": -0.00390625,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "go2",
+      "seed": 2,
+      "reached_transfer": 0.23046875,
+      "reached_scratch": 0.18359375,
+      "transfer_gain": 0.046875,
+      "distance": 1.9172316789627075
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "a1",
+      "seed": 2,
+      "reached_transfer": 0.28125,
+      "reached_scratch": 0.27734375,
+      "transfer_gain": 0.00390625,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "cond",
+      "source": "anymal_c",
+      "target": "go1",
+      "seed": 2,
+      "reached_transfer": 0.45703125,
+      "reached_scratch": 0.40625,
+      "transfer_gain": 0.05078125,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "go2",
+      "seed": 2,
+      "reached_transfer": 0.1953125,
+      "reached_scratch": 0.18359375,
+      "transfer_gain": 0.01171875,
+      "distance": 1.7887461185455322
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "anymal_c",
+      "seed": 2,
+      "reached_transfer": 0.765625,
+      "reached_scratch": 0.8671875,
+      "transfer_gain": -0.1015625,
+      "distance": 2.9723403453826904
+    },
+    {
+      "condition": "cond",
+      "source": "a1",
+      "target": "go1",
+      "seed": 2,
+      "reached_transfer": 0.45703125,
+      "reached_scratch": 0.40625,
+      "transfer_gain": 0.05078125,
+      "distance": 1.6351933479309082
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "go2",
+      "seed": 2,
+      "reached_transfer": 0.15625,
+      "reached_scratch": 0.18359375,
+      "transfer_gain": -0.02734375,
+      "distance": 0.7224181890487671
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "anymal_c",
+      "seed": 2,
+      "reached_transfer": 0.87109375,
+      "reached_scratch": 0.8671875,
+      "transfer_gain": 0.00390625,
+      "distance": 2.4719138145446777
+    },
+    {
+      "condition": "cond",
+      "source": "go1",
+      "target": "a1",
+      "seed": 2,
+      "reached_transfer": 0.328125,
+      "reached_scratch": 0.27734375,
+      "transfer_gain": 0.05078125,
+      "distance": 1.6351933479309082
+    }
+  ],
+  "summary": {
+    "base": {
+      "n_pairs": 36,
+      "mean_TG": 0.0068359375,
+      "mean_scratch": 0.4270833333333333,
+      "spearman_dist_TG": 0.3464607464607465,
+      "spearman_dist_TG_ci95": [
+        0.06614543114543116,
+        0.5969626769626768
+      ],
+      "spearman_dist_residualTG": 0.22316602316602321
+    },
+    "cond": {
+      "n_pairs": 36,
+      "mean_TG": -0.0107421875,
+      "mean_scratch": 0.4401041666666667,
+      "spearman_dist_TG": -0.17966537966537968,
+      "spearman_dist_TG_ci95": [
+        -0.4705276705276706,
+        0.18084942084942002
+      ],
+      "spearman_dist_residualTG": -0.02110682110682111
+    }
+  },
+  "wall_s": 778.4360572070582
+}

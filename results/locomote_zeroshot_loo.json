@@ -1,0 +1,112 @@
+{
+  "rows": [
+    {
+      "held_out": "go2",
+      "seed": 0,
+      "dist_to_train": 1.4761319955190022,
+      "zeroshot_reached": 0.08984375,
+      "indist_reached": 0.58203125
+    },
+    {
+      "held_out": "go2",
+      "seed": 1,
+      "dist_to_train": 1.4761319955190022,
+      "zeroshot_reached": 0.05078125,
+      "indist_reached": 0.4856770833333333
+    },
+    {
+      "held_out": "go2",
+      "seed": 2,
+      "dist_to_train": 1.4761319955190022,
+      "zeroshot_reached": 0.015625,
+      "indist_reached": 0.4973958333333333
+    },
+    {
+      "held_out": "anymal_c",
+      "seed": 0,
+      "dist_to_train": 2.4538286129633584,
+      "zeroshot_reached": 0.24609375,
+      "indist_reached": 0.3216145833333333
+    },
+    {
+      "held_out": "anymal_c",
+      "seed": 1,
+      "dist_to_train": 2.4538286129633584,
+      "zeroshot_reached": 0.296875,
+      "indist_reached": 0.234375
+    },
+    {
+      "held_out": "anymal_c",
+      "seed": 2,
+      "dist_to_train": 2.4538286129633584,
+      "zeroshot_reached": 0.2421875,
+      "indist_reached": 0.24609375
+    },
+    {
+      "held_out": "a1",
+      "seed": 0,
+      "dist_to_train": 2.1320932706197104,
+      "zeroshot_reached": 0.16796875,
+      "indist_reached": 0.5143229166666666
+    },
+    {
+      "held_out": "a1",
+      "seed": 1,
+      "dist_to_train": 2.1320932706197104,
+      "zeroshot_reached": 0.09375,
+      "indist_reached": 0.45703125
+    },
+    {
+      "held_out": "a1",
+      "seed": 2,
+      "dist_to_train": 2.1320932706197104,
+      "zeroshot_reached": 0.09375,
+      "indist_reached": 0.4661458333333333
+    },
+    {
+      "held_out": "go1",
+      "seed": 0,
+      "dist_to_train": 1.609841783841451,
+      "zeroshot_reached": 0.0390625,
+      "indist_reached": 0.43359375
+    },
+    {
+      "held_out": "go1",
+      "seed": 1,
+      "dist_to_train": 1.609841783841451,
+      "zeroshot_reached": 0.03125,
+      "indist_reached": 0.4583333333333333
+    },
+    {
+      "held_out": "go1",
+      "seed": 2,
+      "dist_to_train": 1.609841783841451,
+      "zeroshot_reached": 0.03125,
+      "indist_reached": 0.4479166666666667
+    }
+  ],
+  "summary": {
+    "held_means_dist_zeroshot": {
+      "go2": [
+        1.4761319955190022,
+        0.052083333333333336
+      ],
+      "anymal_c": [
+        2.4538286129633584,
+        0.26171875
+      ],
+      "a1": [
+        2.1320932706197104,
+        0.11848958333333333
+      ],
+      "go1": [
+        1.609841783841451,
+        0.033854166666666664
+      ]
+    },
+    "spearman_dist_zeroshot": 0.7999999999999999,
+    "mean_zeroshot": 0.11653645833333333,
+    "mean_indist": 0.4287109375
+  },
+  "wall_s": 585.6916357530281
+}
